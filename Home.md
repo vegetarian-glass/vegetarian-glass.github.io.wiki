@@ -1,1 +1,1 @@
-Welcome to the vegetarian-glass.github.io wiki!
+Home Page - From GH Wiki
